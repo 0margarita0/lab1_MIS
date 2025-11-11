@@ -1,13 +1,7 @@
 class Exam {
   final String subject;
-  final DateTime dateTime;
-  final List<String> rooms;
-  final bool isPassed;
+  final DateTime date;
+  final List<String> locations;
 
-  Exam({
-    required this.subject,
-    required this.dateTime,
-    required this.rooms,
-    required this.isPassed,
-  });
+  Exam({required this.subject, required this.date, required this.locations});
 }
